@@ -1,0 +1,3 @@
+COM_PORT = 'COM3'
+BAUD_RATE = 115200
+OPC_UA_ENDPOINT = 'opc.tcp://localhost:4840'
